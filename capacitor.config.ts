@@ -4,7 +4,6 @@ const config: CapacitorConfig = {
   appId: 'com.aaccommunicator.app',
   appName: 'AAC Communicator',
   webDir: 'out',
-  bundledWebRuntime: false,
   server: {
     androidScheme: 'https'
   },
@@ -12,12 +11,12 @@ const config: CapacitorConfig = {
     SplashScreen: {
       launchShowDuration: 3000,
       launchAutoHide: true,
-      backgroundColor: "#ffffff",
-      androidSplashResourceName: "splash",
-      androidScaleType: "CENTER_CROP",
+      backgroundColor: '#ffffff',
+      androidSplashResourceName: 'splash',
+      androidScaleType: 'CENTER_CROP',
       showSpinner: true,
-      androidSpinnerStyle: "large",
-      spinnerColor: "#3b82f6"
+      androidSpinnerStyle: 'large',
+      spinnerColor: '#3b82f6'
     },
     StatusBar: {
       style: 'dark',
