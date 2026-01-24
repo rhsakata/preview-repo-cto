@@ -1,9 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AAC Communication App for Autistic Children
 
-## Getting Started
+An accessible, affordable Augmentative and Alternative Communication (AAC) application designed to help children with autism spectrum disorder (ASD) communicate effectively using visual symbols, text, and voice output.
 
-First, run the development server:
+## 📋 Overview
 
+This project aims to create a tablet-optimized web application that provides intuitive, customizable tools enabling children with autism to express their needs, feelings, wants, and ideas. The app is designed with accessibility, user-friendliness, and cultural sensitivity at its core.
+
+### Key Features
+- **Symbol-Based Communication**: Customizable symbol library with visual representations
+- **Text-to-Speech Output**: Natural voice synthesis in multiple languages
+- **Personalizable Communication Boards**: Create and customize layouts for quick symbol access
+- **Multi-User Profiles**: Support for multiple children with individual settings
+- **Progress Tracking**: Analytics and reports for parents and therapists
+- **Offline Functionality**: Full functionality without internet connection
+- **Accessibility-First Design**: WCAG 2.1 AA compliant with high contrast options
+
+### Target Platform
+- **Platform**: Web-based application (Next.js)
+- **Target Device**: Tablet devices (iPad, Android tablets)
+- **Primary Language**: English (US)
+- **Planned Languages**: Brazilian Portuguese, Latin American Spanish
+
+## 📖 Documentation
+
+For detailed information about the project, see the [Product Requirements Document (PRD)](./PRD.md) which includes:
+- Overview and Product Vision
+- User Personas
+- Functional and Non-Functional Requirements
+- Competitive Analysis
+- Implementation Resources
+- Development Timeline
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+ installed
+- npm, yarn, pnpm, or bun package manager
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd aac-communication-app
+```
+
+2. Install dependencies:
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+# or
+bun install
+```
+
+3. Run the development server:
 ```bash
 npm run dev
 # or
@@ -14,23 +67,48 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🏗️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework**: Next.js 16 (React-based)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS 4
+- **Database**: PostgreSQL (planned)
+- **Hosting**: Vercel
+
+## 🎯 Project Goals
+
+1. **Accessibility**: Create an intuitive, WCAG-compliant interface for children with diverse communication needs
+2. **Affordability**: Provide a freemium model removing financial barriers to AAC technology
+3. **Cross-Platform**: Ensure availability across different devices and operating systems
+4. **Customization**: Allow parents and therapists to tailor the app to each child's unique needs
+5. **Evidence-Based**: Ground features in AAC research and best practices
+
+## 🤝 Contributing
+
+This project is focused on supporting autistic children and their families. Contributions that improve accessibility, user experience, and functionality are welcome.
+
+## 📄 License
+
+[License information to be determined]
+
+## 🙏 Acknowledgments
+
+Built with support from autism research, AAC specialists, and parent advisory boards to ensure the app meets the real needs of children with autism.
+
+---
 
 ## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+To learn more about the technologies used:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- [Next.js Documentation](https://nextjs.org) - Learn about Next.js features
+- [Tailwind CSS](https://tailwindcss.com) - Utility-first CSS framework
+- [TypeScript](https://www.typescriptlang.org/) - Typed JavaScript
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The easiest way to deploy this Next.js app is to use the [Vercel Platform](https://vercel.com/new).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Check out the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploy) for more details.
