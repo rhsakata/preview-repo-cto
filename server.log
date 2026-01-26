@@ -5,7 +5,7 @@ npm warn Unknown env config "python". This will stop working in the next major v
 
    ▲ Next.js 16.0.7
    - Local:         http://localhost:3000
-   - Network:       http://10.16.73.3:3000
+   - Network:       http://10.16.25.144:3000
 
  ✓ Starting...
  ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
@@ -15,4 +15,4 @@ npm warn Unknown env config "python". This will stop working in the next major v
  Detected additional lockfiles: 
    * /home/engine/project/package-lock.json
 
- ✓ Ready in 857ms
+ ✓ Ready in 868ms
